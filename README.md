@@ -1,7 +1,7 @@
 ## Hey I'm Helina
 ML Engineer<br/>
 Here's me on [LinkedIn](https://www.linkedin.com/in/helina-asadi-6aba85220/overlay/about-this-profile/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base%3BlW4yb8PSQ4aCJH%2Bl9VZ%2FUw%3D%3D)<br/>
-BSc in Computer Engineering from the Tabriz University<br/>
+BSc in Computer Engineering from the University of Tabriz<br/>
 
 <!--
 **HelinaAsadi/HelinaAsadi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
